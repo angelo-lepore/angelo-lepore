@@ -13,6 +13,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=for-the-badge)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge)
 
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge)
@@ -31,6 +32,8 @@
 
 - 👾 **CloudGames** → un progetto di gruppo in cui abbiamo creato un e-commerce di videogiochi.
 - 🎬 **Film Tracker** → una web app per tenere traccia dei film visti e di quelli da guardare.
+- 📝 **Task Manager** → un’applicazione per gestire le attività quotidiane con funzionalità di aggiunta, modifica e cancellazione.
+- 📱 **PhoneCompare** → un’applicazione per confrontare smartphone.
 
 ## 🎮 Hobby & Passioni
 
